@@ -1,0 +1,6 @@
+option(
+  'high_performance',
+  type: 'boolean',
+  value: false,
+  description: 'PAHO high performance',
+)
